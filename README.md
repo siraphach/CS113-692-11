@@ -20,3 +20,10 @@
     TYPE var_name[size+2] for จองที่ต้องใช้ sizeที่ต้องการ + 2
 
 ## week 3
+    return type need to be same type of return variable
+    if have global_var and local_var use same name choose to use local_var before global_var
+    void is special keyword that can be returntype but not datatype
+
+    type name(type var); เพื่อบอกว่ามีฟังก์ชั่นนี้แต่ยังไม่บอกการทำงานจากนั้นหากต้องการใช้สามารถไปสร้าฃฟักฃ์ชั่นด้งยชื่อเดียวกันได้ในภายหลัง
+    <math.h>
+    <ctype.h>
